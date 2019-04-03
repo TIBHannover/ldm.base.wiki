@@ -4,23 +4,30 @@ Based on the goals of a project, the target discipline, and whether the data is 
 There are a number of data life cycles available nowadays, e.g., [DataOne](https://www.dataone.org/data-life-cycle), [USGS](https://www.usgs.gov/products/data-and-tools/data-management/data-lifecycle), [DCC](http://www.dcc.ac.uk/resources/curation-lifecycle-model), and [GFBio](https://www.gfbio.org/training/materials/data-lifecycle). A brief introduction to the more widely-used ones is provided in the following sections.
 
 ## 1. DataOne
-DataOne has introduced a data lifecycle for the field of ecology and environmental sciences but its generic enough that can be easily adapted to the needs of other domains.
+DataOne has introduced a data lifecycle for the field of ecology and environmental sciences but it is generic enough that can be easily adapted to the needs of other domains.
 
-TBD
+![The DataOne Lifecycle](https://raw.githubusercontent.com/wiki/TIBHannover/ldm.base/images/dataone_lifecycle.png)
+
+It is a sequence of steps that are advised to be performed in order. However, practitioners can customize the contents of the steps or bypass them if no action is provisioned.
 
 ## 2. GFBio
 GFBio data lifecycle is based on that of DataOne, with direct navigation paths between non-neighboring steps.
+
+![The GfBio Lifecycle](https://raw.githubusercontent.com/wiki/TIBHannover/ldm.base/images/gfbio_lifecycle.png)
 
 These jumps allow the researchers to customize the lifecycle according to their needs and bypass the steps that are not needed in a specific project.
 
 ## 3. USGS
 The United States Geological Survey (USGS) has distinguished between operational and administrative (supportive) activities. Operational activities are still sequential. The whole sequence can however iterate. The administrative activities are designed to be continuous and ambient, meaning that they should be done all along the project lifecycle without any imposed order.
 
+![The USGS Lifecycle](https://raw.githubusercontent.com/wiki/TIBHannover/ldm.base/images/usgs_lifecycle.jpg)
 
 This process model build a rotary ring of operation activities alongside a set of administrative ones that can be performed at any given time. This practice not only creates a cleaner and more focused research-related pipeline but also allows for performing parallel execution of activities. For example, while data is produced by a sensor network or a series of satellite images are steamed to the lab, data quality control procedures can be engaged. Data annotation can be conducted in parallel, too.
 
 ## 4. DCC
 DCC Curation Lifecycle Model approaches the data management from the curation and preserving perspective.
+
+![The DCC Lifecycle](https://raw.githubusercontent.com/wiki/TIBHannover/ldm.base/images/dcc_lifecycle.png)
 
 Combining all the above-mentioned data lifecycles yields the following working areas: Planning, Acquisition, Quality control and assurance, Integrating, Analysis, Describing, Disseminating, Management, and Maintenance. In the following sections, each of these working areas is explained in more details.
 
