@@ -8,7 +8,7 @@ We also provide guidance for contributing and/or further customizing the LDM for
 
 [Research Data Management](https://github.com/TIBHannover/ldm.base/wiki/Research-data-Management)
 
-[LDM Distributions](https://github.com/TIBHannover/ldm.base/wiki/distributions)
+[LDM Distributions](https://github.com/TIBHannover/ldm.base/wiki/LDM-Distributions)
 
 [Deployment](https://github.com/TIBHannover/ldm.base/wiki/deployment)
 
