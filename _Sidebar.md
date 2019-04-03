@@ -4,6 +4,7 @@
 * [Research Data Management][rdm]
 * [LDM Distributions][distro]
 * [Deployment][deployment]
+* [Installation][installation]
 * [Hosting][hosting]
 * [Support][support]
 * [Contribution][contrib]
@@ -13,7 +14,7 @@
 [rdm]: https://github.com/TIBHannover/ldm.base/wiki/Research-data-Management
 [distro]: https://github.com/TIBHannover/ldm.base/wiki/LDM-Distributions
 [deployment]: https://github.com/TIBHannover/ldm.base/wiki/deployment
-[Installation]: https://github.com/TIBHannover/ldm.base/wiki/installation
+[installation]: https://github.com/TIBHannover/ldm.base/wiki/installation
 [hosting]: https://github.com/TIBHannover/ldm.base/wiki/hosting
 [support]: https://github.com/TIBHannover/ldm.base/wiki/Support
 [contrib]: https://github.com/TIBHannover/ldm.base/wiki/Contribution
