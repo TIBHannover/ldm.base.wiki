@@ -16,6 +16,6 @@ We also provide guidance for contributing and/or further customizing the LDM for
 
 [Hosting](https://github.com/TIBHannover/ldm.base/wiki/hosting)
 
-[Support](https://github.com/TIBHannover/ldm.base/wiki/hosting)
+[Support](https://github.com/TIBHannover/ldm.base/wiki/Support)
 
-[Contribution](https://github.com/TIBHannover/ldm.base/wiki/contrib)
+[Contribution](https://github.com/TIBHannover/ldm.base/wiki/Contribution)
