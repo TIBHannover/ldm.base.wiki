@@ -1,8 +1,8 @@
 This is the installation page of the LDM.Base for version 2.8.2.
-This installation will deploy and execute LDM.Base using the `ldm.base-2.8.2` branch.
+This installation will deploy and run LDM.Base using the `ldm.base-2.8.2` branch.
 
 # Initial steps
-**There maybe a need for registerting keys and ppa entries based on the deployment OS**
+**There may be a need for registering keys and ppa entries based on the deployment OS**
 ```
 sudo add-apt-repository ppa:git-core/ppa
 sudo apt-get update
