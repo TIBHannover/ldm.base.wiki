@@ -9,6 +9,11 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
+Install VirualBox
+```
+sudo apt-get install -y virtualbox
+```
+
 Install Git
 ```
 sudo apt-get install -y git
